@@ -1,0 +1,31 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net7.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+
+  <ItemGroup>
+
+    <PackageReference Include="System.Data.SqlClient" Version="4.8.6" />
+	  <PackageReference Include="Microsoft.EntityFrameworkCore" Version="7.0.17" />
+
+	  <PackageReference Include="Microsoft.EntityFrameworkCore.SqlServer" Version="7.0.17" />
+
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\BcwebtonTechnologies.Reflection\BcwebtonTechnologies.Reflection.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Reference Include="DordStream.Builder">
+      <HintPath>bin\Release\net7.0\DordStream.Builder.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.Extensions.DependencyInjection.Abstractions">
+      <HintPath>..\..\..\..\..\Program Files\dotnet\shared\Microsoft.AspNetCore.App\7.0.13\Microsoft.Extensions.DependencyInjection.Abstractions.dll</HintPath>
+    </Reference>
+  </ItemGroup>
+
+</Project>
